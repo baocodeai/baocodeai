@@ -118,15 +118,6 @@ BFS, DFS, UCS, A\*, Minimax, Genetic Algorithm and more, with a custom heuristic
 
 ---
 
-### 📊 GitHub Activity
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=baocodeai&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=baocodeai&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="top langs">
-</p>
-
----
-
 <p align="center">
   <i>Open to opportunities in Computer Vision and applied AI — feel free to reach out.</i>
 </p>
