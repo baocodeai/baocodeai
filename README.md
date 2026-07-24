@@ -8,7 +8,6 @@
 <p align="center">
   <a href="mailto:baonv.work@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://www.linkedin.com/in/vubaonguyen"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://drive.google.com/file/d/1Y6kw1LDpFbcUCQBRlGPqdiMav_v9JM5U/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-2ea44f?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume"></a>
 </p>
 
 ---
